@@ -1,0 +1,22 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  @apply bg-gray-50 text-slate-800;
+}
+.container {
+  @apply max-w-5xl mx-auto px-4;
+}
+.header {
+  @apply py-8;
+}
+.hero {
+  @apply bg-white rounded-lg shadow p-8 my-6;
+}
+.card {
+  @apply bg-white rounded-lg shadow p-6;
+}
+.button-primary {
+  @apply bg-emerald-500 hover:bg-emerald-600 text-white font-semibold py-2 px-4 rounded;
+}

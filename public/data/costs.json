@@ -1,0 +1,8 @@
+[
+  {"BuildingType":"Retail","City":"Cape Town","Cost per m2":12000},
+  {"BuildingType":"Office","City":"Cape Town","Cost per m2":13500},
+  {"BuildingType":"Hospital","City":"Cape Town","Cost per m2":20000},
+  {"BuildingType":"Retail","City":"Dublin","Cost per m2":2500},
+  {"BuildingType":"Office","City":"Dublin","Cost per m2":3000},
+  {"BuildingType":"Hospital","City":"Dublin","Cost per m2":4500}
+]
